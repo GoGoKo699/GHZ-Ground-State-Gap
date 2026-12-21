@@ -1,0 +1,19 @@
+# GHZ ground-state gap
+
+> For a unique ground state of fidelity at least 1−ε with GHZ on n data qubits after tracing the auxiliaries, the optimal first gap divided by the full bandwidth has order ε(k/n)². Each term touches at most k sites, including auxiliaries. The theorem covers 2 ≤ k < n and 0 < ε ≤ 1/8.
+
+## Scientific questions
+
+- [Overview](README.md) gives the result and assumptions.
+- [Model and theorem](science/README.md) defines squared overlap and full spectral width. It distinguishes an energy gap from preparation time.
+- [Upper bound](science/bound.md) derives a finite Chebyshev bound allowing arbitrary finite auxiliary systems.
+- [Switch](science/switch.md) proves the odd and even endpoint estimates, excludes competing states, and controls leakage.
+- [Two-site terms](science/two-body.md) uses one auxiliary qudit of dimension O(log n). The all-qubit two-site question is open.
+- [Locality](science/locality.md) counts sites in the repetition encoding and proves the exact ε ratio for interactions on at least half the qubits but fewer than n.
+- [Related work](references/related-work.md) and [bibliography](references/references.bib) identify inherited techniques and comparisons.
+
+## Study and reproduction
+
+- [Learning route](learning/README.md) works a four-spin example and translates Chung's distance argument.
+- [Milestones](learning/MILESTONES.md) gives dependencies and source pointers.
+- [Verification instructions](verification/README.md) and [NumPy script](verification/verify.py) test full finite spectra. The example coupling and level count differ from the conservative proof settings.
