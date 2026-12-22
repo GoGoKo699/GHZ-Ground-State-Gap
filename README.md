@@ -26,7 +26,13 @@ The constants are uniform. At fixed interaction order and infidelity, the gap fr
 
 The [upper bound](science/bound.md) allows arbitrary finite auxiliary systems. The matching examples use all-to-all connectivity and have nonpositive off-diagonal entries in the chosen basis. Whether two-qubit interactions alone attain the same scaling remains open.
 
-## How the construction works
+## What if every ground-state amplitude is prescribed?
+
+On an even open chain of $`n\ge4`$ qubits, place the small weight outside the two aligned configurations uniformly on the intermediate strings $`|1^j0^{n-j}\rangle`$. For this [specific near-GHZ state](science/ground-path.md), the optimal two-site gap fraction falls to $`\Theta(\varepsilon/n^3)`$, even allowing arbitrary connectivity and finite auxiliary sites. A chain of qubits attains this order. Its absolute gap is $`\Theta(\varepsilon/n^2)`$ and its full width grows linearly.
+
+The same Hamiltonian lets us compare spectral isolation with preparation. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) proves that the fastest time-independent adjacent-pair jumps annihilating this state, with squared operator norms totaling at most six per bond, need $`\Theta(n^3/\varepsilon)`$ time to reach trace distance $`1/4`$ from every input, without auxiliaries. The [first excitation's endpoint amplitudes](science/ground-path.md#from-the-gap-to-the-endpoint-defects) explain the extra factor of $`n`$.
+
+## How the fidelity-only construction works
 
 A [switch qubit](science/switch.md) selects between two spin Hamiltonians. One favors the aligned configurations. The other lets a collective rotation carry one configuration into the other. Weak mixing separates the two GHZ phases while keeping most of the ground state in the aligned sector. For odd register sizes a small transverse field supplies a parity change that the pair interactions cannot produce.
 
@@ -35,7 +41,7 @@ The proofs bound the next energy level and the top of the spectrum even outside 
 ## Reading and reproduction
 
 - [Scientific account](science/README.md) gives the model, theorem, proofs and resource accounting.
-- [Learning bridge](learning/README.md) works through a four-spin example and connects spectral graph theory to the [30 milestones](learning/MILESTONES.md).
+- [Learning bridge](learning/README.md) works through a four-spin example and connects operator dynamics and spectral graph theory to the [30 milestones](learning/MILESTONES.md).
 - [Related work](references/related-work.md) compares spectral bounds and earlier GHZ constructions, with a [bibliography](references/references.bib).
 - [Verification](verification/README.md) explains the finite tests and numerical tolerances. [Reader guide](llms.txt) maps questions to the files that answer them.
 
@@ -43,6 +49,7 @@ Run from the repository root with Python 3.12 and NumPy installed.
 
 ```bash
 OPENBLAS_NUM_THREADS=1 python3 verification/verify.py
+OPENBLAS_NUM_THREADS=1 python3 verification/check_ground_path.py
 ```
 
 ## Purpose and contact

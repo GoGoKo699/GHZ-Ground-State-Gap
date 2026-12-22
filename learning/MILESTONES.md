@@ -1,8 +1,8 @@
 # Thirty milestones for the GHZ gap
 
-The first ten milestones connect individual spin flips to a spectral question. The next twenty follow two arguments that have to meet at the same energy scale. One limits the gap of every admissible Hamiltonian. The other builds a Hamiltonian and accounts for every extra level it introduces.
+The first ten milestones connect individual spin flips, energy measurements and quantum channels to a spectral question. The next twenty trace a universal bound and constructions that match it, then ask what changes when the entire data vector is prescribed. The final comparison separates energy costs from preparation times.
 
-The [reading bridge](README.md) connects Fan Chung’s revised [Spectral Graph Theory, Chapter 3](https://fanchung.ucsd.edu/research/cb/ch3.pdf) to the quantum problem. Each entry identifies its prerequisites and links to the relevant argument.
+The [reading bridge](README.md) translates the educational anchor, Rivas and Huelga’s *Open Quantum Systems: An Introduction* ([RH, arXiv:1104.5242v2](https://arxiv.org/abs/1104.5242v2)), to the register and its dynamics. Fan Chung’s revised [Spectral Graph Theory, Chapter 3](https://fanchung.ucsd.edu/research/cb/ch3.pdf) supplies the graph method used in the static bound.
 
 ## Background and preliminaries
 
@@ -16,11 +16,11 @@ From M01, trace out any single data spin. The cross terms vanish, so an interact
 
 ### M03 · Why divide the gap by the width?
 
-From M02, compare a Hamiltonian with a positive multiple of itself. Both have the same ground state. The gap and full energy range scale together, making their ratio a meaningful way to compare designs. [Model](../science/README.md#model)
+From M02, compare a Hamiltonian with a positive multiple of itself. Both have the same ground state. The gap and full energy range scale together. Their ratio is unchanged even though the associated oscillation frequencies change. [RH §§2.1–2.3](README.md#from-an-energy-measurement-to-a-preparation-experiment) · [Model](../science/README.md#model)
 
 ### M04 · Where is fidelity measured?
 
-From M01 and M03, distinguish the data state obtained by tracing out the auxiliary system from the full Hamiltonian whose spectrum sets the energy budget. A good data marginal can arise with several auxiliary levels populated. [Marginal fidelity](../science/bound.md#turning-the-marginal-into-two-amplitudes)
+From M01 and M03, distinguish the data state obtained by tracing out the auxiliary system from the full Hamiltonian whose spectrum sets the energy budget. A mixed data state may arise from entanglement with an auxiliary system. Prescribing a pure data state forces the full ground vector to factor. [RH §§4.2–4.3](README.md#from-an-energy-measurement-to-a-preparation-experiment) · [Marginal fidelity](../science/bound.md#turning-the-marginal-into-two-amplitudes)
 
 ### M05 · How far can a matrix power reach?
 
@@ -44,7 +44,7 @@ From M04 and M08, consider an additional state decoupled from the pair. A low en
 
 ### M10 · What would settle the optimization?
 
-Combine M06, M08 and M09. A distance argument can rule out large gaps, while a construction must exhibit a unique ground state, adequate marginal fidelity and a matching ratio in the entire space. [Scientific overview](../science/README.md)
+Combine M06, M08 and M09. A distance argument can rule out large gaps, while a construction must exhibit a unique ground state, adequate marginal fidelity and a matching ratio in the entire space. For a preparation claim one must also specify a generator and prove convergence from arbitrary inputs. [RH §5.2](README.md#from-an-energy-measurement-to-a-preparation-experiment) · [Scientific overview](../science/README.md)
 
 ## Narrative and innovation
 
@@ -110,22 +110,22 @@ From M20, M22 and M24, bound the inverse compressed to the first auxiliary level
 
 ### M26 · How does larger interaction order help?
 
-From M15 and M22, group data spins into repetition blocks. Two whole-block flips and one switch must fit in a single term. The number of blocks now replaces the spin count in every coefficient. [Repetition blocks](../science/locality.md#repetition-blocks)
+From M09, M15 and M22, group spins into repetition blocks. Two whole-block flips and one switch must fit in a term. Whole-block flips preserve each spin’s difference from its block representative, so a penalty can shift unwanted copies of the spectrum while keeping the total width controlled. [Repetition blocks](../science/locality.md#repetition-blocks)
 
-### M27 · What happens to nonuniform blocks?
+### M27 · When can the design achieve exact equality?
 
-From M09 and M26, label each spin by its difference from the block representative. Whole-block flips preserve these labels. The penalty shifts each unwanted copy of the spectrum without changing its shape. [Full spectrum](../science/locality.md#repetition-blocks)
+From M14 and M26, split the system into two blocks once each fits in a term. Restricting each flip to uniform strings keeps all defect levels within unit width and achieves the degree-one bound. Compare the [four-spin example](README.md#four-spins-with-two-site-interactions) with the [two-block spectrum](../science/locality.md#equality-at-half-the-system).
 
-### M28 · When can the design achieve exact equality?
+### M28 · Why does one wall give the gap but many walls set the width?
 
-From M14 and M27, split the system into two blocks once each fits in a term. Restricting each flip to uniform strings keeps all defect levels within unit width and achieves the degree-one bound. [Two-block spectrum](../science/locality.md#equality-at-half-the-system)
+From M03, M04 and M09, fix the data amplitudes proportional to $`(1,a,\ldots,a,1)`$ on the ordered strings of an even chain. Identify the ground vector as spanning the kernel of a weighted difference matrix. Explain how counting an odd number of ordered walls gives sums of distinct one-wall energies plus a reverse-wall penalty. Check the [six-qubit example](README.md#what-fixing-the-whole-state-costs) against the [full spectrum](../science/ground-path.md#full-spectrum).
 
-### M29 · Which checks distinguish a large gap from a large ratio?
+### M29 · Can arbitrary pairs improve the prescribed-state scaling?
 
-From M22, M25 and M28, compare the eight-spin switch and qudit examples. Similar gaps coexist with very different widths. Full diagonalization tests this distinction at finite size, while uniform estimates require the proofs. [Numerical checks](../verification/README.md)
+From M04, M15 and M28, interpolate slowly between opposite endpoint signs to produce a low-energy orthogonal trial vector. Explain why ground equations outside the path constrain the active single flips, and why testing disjoint pairs together charges their coefficients to the full width. This bounds even Hamiltonians that do not preserve the path. [Prescribed-state bound](../science/ground-path.md#upper-bound-for-arbitrary-pairs)
 
 ### M30 · What is optimal, and under which resources?
 
-Join M15, M25 and M27–M29. Match the universal upper bound to each construction, identify the exact half-system regime and distinguish a growing qudit from a qubit-only two-body implementation. The latter remains open at general sizes. [Theorem and scope](../science/README.md) · [Closest work](../references/related-work.md)
+Join M10, M25 and M26–M29. Distinguish the fidelity-only two-site optimum with a growing auxiliary qudit from the smaller optimum at a prescribed pure profile. The all-qubit two-site question for the broader task remains open. For the fixed chain, use the endpoint equation to explain why an allowed reset sees the first excitation at a rate smaller by order $`n`$ than the absolute energy gap. Relate this to the separate proof of worst-input convergence. [Theorem and scope](../science/README.md) · [RH §5.2 and endpoint loss](README.md#how-a-jump-sees-the-first-excitation) · [Finite checks](../verification/README.md) · [Closest work](../references/related-work.md)
 
 [Reading bridge](README.md) · [Project overview](../README.md)

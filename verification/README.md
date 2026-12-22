@@ -21,3 +21,15 @@ For three through eight data qubits, the script tests infidelity budgets of 0.12
 The switch and qudit examples use a coupling prefactor of 0.1 and a truncation scale of 8 for the qudit. These are illustrative choices for well-resolved gaps in double precision. The uniform proof uses a fixed coupling prefactor at most 0.0001 and qudit scale 256. At scale 256 the script separately tests the inverse inequalities and opposite-endpoint lower bound at energies −1, −0.5 and 0, for three through eight data qubits. The [proofs](../science/README.md) establish the uniform scaling.
 
 For example, at eight spins and budget 0.125 the switch and qudit gaps are close to 0.0073. Their widths are about 21 and 4,379 respectively. Counting the highest mediator levels makes a large difference to the normalized gap. The checks use double precision with absolute spectral tolerance of 1e-9.
+
+## Prescribed ground state
+
+Run the [wall-sector check](check_ground_path.py) with the same NumPy installation.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python3 verification/check_ground_path.py
+```
+
+For $`n=4,6,8`$ and each of $`\varepsilon=1/8,1/11,10^{-4}`$, this test builds the spin Hamiltonian and the one-wall matrix independently. It compares each sector after the reverse-wall sign change with the shifted exterior power and checks the spectral bounds. For six sites at $`a=1/5`$, the gap is about 0.013039983656364, the width is 16.08, and the lowest energy off the path is about 2.305664007454. The endpoint equations and eigenvalue derivative give the same reset rate of about 0.004156373549354.
+
+The [variational proof](../science/ground-path.md#upper-bound-for-arbitrary-pairs) covers all competing two-site Hamiltonians. The finite calculation tests the attaining chain. The [dynamical checks](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/verification/README.md) test the same state under endpoint resets.

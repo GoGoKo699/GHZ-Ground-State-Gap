@@ -95,4 +95,12 @@ The [two-body variant](../science/two-body.md) replaces the controlled
 quadratic term with one auxiliary system of logarithmically many levels.
 An all-qubit two-body realization at the same scale remains open.
 
+## Prescribing the small component
+
+[Bausch and Crosson](https://arxiv.org/pdf/1609.08571), Lemma 4, show how to give a path clock any strictly positive distribution of ground-state probabilities. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/46c58b08d43d389a761b47038405a90838376c1c/science/model.md) implements motion of one wall using adjacent qubit terms. Its original target has alternating zero amplitudes and is a zero mode of a hopping operator with negative levels.
+
+The [prescribed-state problem](../science/ground-path.md) requires a unique ground state in the entire spin space. It charges every sector in the width. The upper bound on the gap fraction applies even when competing Hamiltonians couple the wall path to other strings. The proof uses the zero amplitudes on these strings, which a fidelity constraint alone cannot supply.
+
+[Rivas and Huelga](https://arxiv.org/abs/1104.5242v2), Sections 2, 4 and 5, give the operator and semigroup background for comparing the static and dynamical questions. The [companion mixing theorem](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a15c953d2ca13cda14655495a5383981adda5edf/science/boundary-mixing.md) optimizes the time for the indicated chain with dark pair jumps. Its converse depends on the local supports as well as the spectrum.
+
 [Bibliography](references.bib) · [Main result](../README.md)
