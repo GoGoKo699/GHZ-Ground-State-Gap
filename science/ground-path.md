@@ -154,7 +154,7 @@ orthogonal to the full ground vector. We can therefore work with data qubits alo
 ### A test vector with flat ends
 
 Suppose $`n\ge20`$. Choose $`f_j=1`$ through $`j=5`$ and $`f_j=-1`$ from $`j=n-5`$ onward,
-with linear interpolation between. The vector $`x_j=u_jf_j`$ on the path is orthogonal to $`d`$
+with linear interpolation between. The vector $`x_j=u_j f_j`$ on the path is orthogonal to $`d`$
 by reflection and has squared norm at least two. Write $`H'_{jk}=\langle j|H'|k\rangle`$.
 Expanding the square and using the ground equation at energy $`E'_0`$ gives
 
@@ -287,7 +287,7 @@ the total interior mass is at most $`2(n-1)\beta\le4/7`$. Hence
 $`\kappa_*/\Delta=\Theta(1/n)`$.
 
 A small initial jump rate alone does not determine a mixing time.
-[Local GHZ Stabilization proves the dynamical bounds](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/boundary-mixing.md)
+[Local GHZ Stabilization proves the dynamical bounds](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a15c953d2ca13cda14655495a5383981adda5edf/science/boundary-mixing.md)
 for this fixed Hamiltonian, with time-independent adjacent-pair jumps annihilating $`d`$,
 squared operator norms summing to at most six per bond and no auxiliaries.
 Optimal worst-input mixing to trace distance $`1/4`$ takes $`\Theta(n^3/\varepsilon)`$,

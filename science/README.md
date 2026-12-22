@@ -43,7 +43,7 @@ G(n,k,\varepsilon)\le
 
 When $`\lceil n/2\rceil\le k\lt n`$ the exact value is $`\varepsilon`$. Below this range we establish the order and leave the optimal coefficient open.
 
-All lower bounds use real Hamiltonians with nonpositive off-diagonal entries in the specified basis. Such Hamiltonians are called stoquastic.
+All lower bounds for this fidelity-only theorem use real Hamiltonians with nonpositive off-diagonal entries in the specified basis. Such Hamiltonians are called stoquastic.
 
 ## Proof route
 
@@ -53,6 +53,12 @@ All lower bounds use real Hamiltonians with nonpositive off-diagonal entries in 
 4. [Arbitrary locality and equality](locality.md). Whole-block flips extend the qubit switch to every $`k\ge3`$ in the theorem. A separate two-block Hamiltonian uses no auxiliary system and attains the finite bound at and above half the system.
 
 In the switch construction, the weight outside the locked target vector is small, yet a rotation through angle $`\pi`$ has unit endpoint amplitude in magnitude. A window of angles of width proportional to $`1/\sqrt n`$ contributes appreciably. The coupling compensates for this window while keeping the total leakage within budget. For odd size, parity would prevent transfer without a small transverse field.
+
+## Fixing the entire data state
+
+A fidelity constraint leaves the small component orthogonal to GHZ largely free. What if its location and phase are fixed? The [prescribed domain-wall theorem](ground-path.md) places equal positive amplitude at every intermediate position of a wall. The optimal two-site gap fraction for this exact pure data marginal is $`\Theta(\varepsilon/n^3)`$ on even chains of at least four qubits.
+
+The proof first accounts for every multiwall sector of an explicit chain. It then uses the ground equation on strings of zero amplitude to control all competing pair Hamiltonians. This extra restriction explains why the example leaves the two-qubit question below open. The [endpoint calculation](ground-path.md#from-the-gap-to-the-endpoint-defects) also supplies the small rate that controls local dissipative preparation.
 
 ## Energy budgets and interpretation
 
