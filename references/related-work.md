@@ -103,4 +103,8 @@ The [prescribed-state problem](../science/ground-path.md) requires a unique grou
 
 [Rivas and Huelga](https://arxiv.org/abs/1104.5242v2), Sections 2, 4 and 5, give the operator and semigroup background for comparing the static and dynamical questions. The [companion mixing theorem](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a15c953d2ca13cda14655495a5383981adda5edf/science/boundary-mixing.md) optimizes the time for the indicated chain with dark pair jumps. Its converse depends on the local supports as well as the spectrum.
 
+## Changing the Hamiltonian for preparation
+
+The [general preparation lower bound](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/9bc4349a39ea47d2e0a75b4f4f3a992f807e0fe8/science/speed-limit.md) applies even when the profile of the small component is unspecified. Here the [signed path](../science/signed-path.md) gives a direct converse for the prescribed state and proves the finite-time contraction used in the [local reservoir](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/f1cfd6f5e287b019da57ef9d68f638bec7415a52/science/positive-wall.md). The [fixed positive chain](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/f986230ee1bf046e4085e5c0ddca48406f694749/science/boundary-mixing.md) and its [extension to interval jumps](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) retain a different constraint on the Hamiltonian.
+
 [Bibliography](references.bib) · [Main result](../README.md)

@@ -33,3 +33,15 @@ OPENBLAS_NUM_THREADS=1 python3 verification/check_ground_path.py
 For $`n=4,6,8`$ and each of $`\varepsilon=1/8,1/11,10^{-4}`$, this test builds the spin Hamiltonian and the one-wall matrix independently. It compares each sector after the reverse-wall sign change with the shifted exterior power and checks the spectral bounds. For six sites at $`a=1/5`$, the gap is about 0.013039983656364, the width is 16.08, and the lowest energy off the path is about 2.305664007454. The endpoint equations and eigenvalue derivative give the same reset rate of about 0.004156373549354.
 
 The [variational proof](../science/ground-path.md#upper-bound-for-arbitrary-pairs) covers all competing two-site Hamiltonians. The finite calculation tests the attaining chain. The [dynamical checks](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/verification/README.md) test the same state under endpoint resets.
+
+## Signed path
+
+Run [check_signed_path.py](check_signed_path.py) with NumPy.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python3 verification/check_signed_path.py
+```
+
+For even sizes 2, 4, 6, 12, 32 and 64 at infidelities $`1/8,1/11,10^{-4}`$, the script checks the row exchange, commutator, norm bounds and [quadratic decay inequality](../science/signed-path.md#controlling-transient-behavior) on the entire orthogonal space. It uses tolerance $`10^{-9}`$.
+
+At six spins and $`\varepsilon=1/11`$, it exponentiates both generators by Taylor expansion and repeated squaring. The squared largest singular values after projection at working time $`8/\gamma`$ are 0.000233268789 and 0.900937069261 for alternating and positive signs, respectively. The script compares both with stored values to absolute tolerance $`10^{-11}`$ and also checks the positive case against the independent spectral formula. The [full spin tests](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/verification/README.md) include jump gains and inputs outside the path.
