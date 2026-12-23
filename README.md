@@ -32,6 +32,14 @@ On an even open chain of $`n\ge4`$ qubits, place the small weight outside the tw
 
 The same Hamiltonian lets us compare spectral isolation with preparation. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) proves that the fastest time-independent adjacent-pair jumps annihilating this state, with squared operator norms totaling at most six per bond, need $`\Theta(n^3/\varepsilon)`$ time to reach trace distance $`1/4`$ from every input, without auxiliaries. The [first excitation's endpoint amplitudes](science/ground-path.md#from-the-gap-to-the-endpoint-defects) explain the extra factor of $`n`$.
 
+## Can the same state be prepared faster?
+
+Yes. With a redesigned Hamiltonian and jumps on intervals of up to four sites, the optimal worst-input time is $`\Theta(n/\sqrt{\varepsilon})`$ for sufficiently large even chains. The stationary state has exactly the prescribed amplitudes. The local budget counts Hamiltonian norms plus squared jump norms at each site, with sum at most one. The dynamics use no auxiliaries or feedback.
+
+- [Alternating signs](science/signed-path.md) retain the zero eigenvector and move other levels to both sides of zero. We prove a bound on the time to the first jump for orthogonal path inputs and a direct lower bound for arbitrary bounded-range generators.
+- [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) shows why widening dark jumps alone still costs at least order $`n^2/\varepsilon`$ with the positive path Hamiltonian.
+- [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) implements the signed path, recycles the jump outputs and proves convergence from every input.
+
 ## How the fidelity-only construction works
 
 A [switch qubit](science/switch.md) selects between two spin Hamiltonians. One favors the aligned configurations. The other lets a collective rotation carry one configuration into the other. Weak mixing separates the two GHZ phases while keeping most of the ground state in the aligned sector. For odd register sizes a small transverse field supplies a parity change that the pair interactions cannot produce.
@@ -50,6 +58,7 @@ Run from the repository root with Python 3.12 and NumPy installed.
 ```bash
 OPENBLAS_NUM_THREADS=1 python3 verification/verify.py
 OPENBLAS_NUM_THREADS=1 python3 verification/check_ground_path.py
+OPENBLAS_NUM_THREADS=1 python3 verification/check_signed_path.py
 ```
 
 ## Purpose and contact

@@ -4,7 +4,7 @@ A Hamiltonian can favor one coherent superposition over its competitors. Prepari
 
 ## From an energy measurement to a preparation experiment
 
-The educational anchor shared with [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction* (2012). Section numbers refer to [arXiv:1104.5242v2](https://arxiv.org/abs/1104.5242v2).
+The educational anchor shared with [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) and [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit) is Ángel Rivas and Susana F. Huelga, *Open Quantum Systems: An Introduction* (2012). Section numbers refer to [arXiv:1104.5242v2](https://arxiv.org/abs/1104.5242v2).
 
 - **Sections 2.1–2.3** introduce operator norms and time evolution. Shift the lowest energy to zero. The norm of the resulting positive Hamiltonian is its full width $`W`$. The first positive energy $`\Delta`$ sets the angular frequency of a coherence between the ground and first excited states in units with $`\hbar=1`$. An initial energy eigenstate keeps its population under this unitary evolution.
 - **Sections 4.2–4.3, Theorem 4.4** give contraction under quantum channels. Tracing out auxiliaries gives the data state used for the GHZ fidelity. The energy width still includes every auxiliary level. To measure convergence to a stationary state, use half the trace norm of the difference of the two states.
@@ -71,5 +71,13 @@ a(a v_0-v_1)=\Delta v_0.
 ```
 
 The [left reset](../science/ground-path.md#from-the-gap-to-the-endpoint-defects) probes $`a v_0-v_1`$, so its rate is $`\Delta^2|v_0|^2/a^2`$. The other end gives the reflected expression. Together their rate is of order $`\Delta/n`$. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a15c953d2ca13cda14655495a5383981adda5edf/science/boundary-mixing.md) proves the corresponding time bound for the full evolution. With fixed adjacent-pair jumps annihilating the target, squared norms summing to at most six per bond and no auxiliaries, the fastest worst-input mixing to trace distance $`1/4`$ takes order $`n^3/\varepsilon`$. The inverse absolute energy gap has order $`n^2/\varepsilon`$.
+
+## Why the signs matter
+
+Return to Rivas and Huelga §5.2, Eq. (46). Group the Hamiltonian and anticommutator terms into $`A\rho+\rho A^\dagger`$. The remaining jump terms add positive contributions. For an initial pure path vector $`x`$, the first part alone gives $`|e^{sA}x\rangle\langle e^{sA}x|`$. Its trace is the probability that no jump has yet occurred.
+
+Take three consecutive weighted amplitudes $`(1,0.9,0.6)`$. Their differences are $`(0.1,0.3)`$. Reflect the middle entry about the average of its neighbors, giving $`0.7`$ and reversing the differences. This is the [row exchange](../science/signed-path.md#exchanging-two-neighboring-differences). Opposite Hamiltonian signs turn this exchange into a commutator that controls slowly varying errors. Equal signs leave the slowest mode of the positive chain intact.
+
+For the six-spin example the [squared survival](../verification/README.md#signed-path) drops from about 0.901 to 0.000233 at the same working time for the worst orthogonal path input. To conclude preparation, follow the [return of the jumped population](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) and apply the trace-distance contraction from §4.3. The target no longer has to be a ground state.
 
 [Scientific account](../science/README.md) · [Finite experiments](../verification/README.md) · [Overview](../README.md)

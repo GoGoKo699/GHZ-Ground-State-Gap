@@ -60,6 +60,10 @@ A fidelity constraint leaves the small component orthogonal to GHZ largely free.
 
 The proof first accounts for every multiwall sector of an explicit chain. It then uses the ground equation on strings of zero amplitude to control all competing pair Hamiltonians. This extra restriction explains why the example leaves the two-qubit question below open. The [endpoint calculation](ground-path.md#from-the-gap-to-the-endpoint-defects) also supplies the small rate that controls local dissipative preparation.
 
+## Keeping the vector while changing its energy ordering
+
+The [signed path](signed-path.md) uses the same weighted differences as the positive chain. It alternates their Hamiltonian signs while retaining positive loss rates. The target is now a stationary eigenvector inside the spectrum. An exchange of neighboring differences controls the time before a jump, and a [slow variation of the endpoint phases](signed-path.md#a-direct-lower-bound-for-arbitrary-local-terms) bounds all bounded-range generators from below. The [full preparation proof](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) adds local recycling and removal of unwanted strings. These results use a per-site strength budget and a fixed trace-distance tolerance.
+
 ## Energy budgets and interpretation
 
 The same **order** holds if the denominator is the sum of the operator norms of the local terms in a specified realization. Indeed, the width is at most twice that sum. In the switch on $`m`$ logical spins, expanding the collective squares gives $`O(m^2)`$ bounded pair terms with switch control, plus scalar and switch energies of total norm $`O(m^2)`$. Block substitution preserves these norms and adds at most $`m`$ unit penalties. The two-body expansion counts each data pair and each spin–qudit coupling separately and also costs $`O(n^2)`$. The exact equality above uses the width convention.

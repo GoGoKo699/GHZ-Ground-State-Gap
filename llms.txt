@@ -11,6 +11,7 @@
 - [Two-site terms](science/two-body.md) uses one auxiliary qudit of dimension O(log n). The all-qubit two-site question is open.
 - [Locality](science/locality.md) counts sites in the repetition encoding and proves the exact ε ratio for interactions on at least half the qubits but fewer than n.
 - [Prescribed domain-wall state](science/ground-path.md) gives the full chain spectrum, the optimal two-site gap fraction Θ(ε/n³) for this exact pure marginal, and the first-excitation loss identity. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) proves the mixing bounds for the fixed chain.
+- [Signed path](science/signed-path.md) proves no-jump contraction and a direct lower bound for the exact target. [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) supplies the full local reservoir and worst-input convergence.
 - [Related work](references/related-work.md) and [bibliography](references/references.bib) identify inherited techniques and comparisons.
 
 ## Study and reproduction
@@ -18,4 +19,5 @@
 - [Learning route](learning/README.md) connects Rivas and Huelga's operator framework to the chain, works a four-spin example and translates Chung's distance argument.
 - [Milestones](learning/MILESTONES.md) gives dependencies and source pointers.
 - [Wall-sector check](verification/check_ground_path.py) compares the complete spin Hamiltonian with shifted exterior powers of the one-wall path.
+- [Signed path check](verification/check_signed_path.py) compares positive and alternating signs and tests the quadratic decay estimate.
 - [Verification instructions](verification/README.md) and [NumPy script](verification/verify.py) test full finite spectra. The example coupling and level count differ from the conservative proof settings.
