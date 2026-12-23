@@ -37,8 +37,8 @@ The same Hamiltonian lets us compare spectral isolation with preparation. [Local
 Yes. With a redesigned Hamiltonian and jumps on intervals of up to four sites, the optimal worst-input time is $`\Theta(n/\sqrt{\varepsilon})`$ for sufficiently large even chains. The stationary state has exactly the prescribed amplitudes. The local budget counts Hamiltonian norms plus squared jump norms at each site, with sum at most one. The dynamics use no auxiliaries or feedback.
 
 - [Alternating signs](science/signed-path.md) retain the zero eigenvector and move other levels to both sides of zero. We prove a bound on the time to the first jump for orthogonal path inputs and a direct lower bound for arbitrary bounded-range generators.
-- [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) shows why widening dark jumps alone still costs at least order $`n^2/\varepsilon`$ with the positive path Hamiltonian.
-- [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) implements the signed path, recycles the jump outputs and proves convergence from every input.
+- [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) shows why widening dark jumps alone still costs at least order $`n^2/\varepsilon`$ with the positive path Hamiltonian.
+- [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/f1cfd6f5e287b019da57ef9d68f638bec7415a52/science/positive-wall.md) implements the signed path, recycles the jump outputs and proves convergence from every input.
 
 ## How the fidelity-only construction works
 

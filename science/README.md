@@ -62,7 +62,7 @@ The proof first accounts for every multiwall sector of an explicit chain. It the
 
 ## Keeping the vector while changing its energy ordering
 
-The [signed path](signed-path.md) uses the same weighted differences as the positive chain. It alternates their Hamiltonian signs while retaining positive loss rates. The target is now a stationary eigenvector inside the spectrum. An exchange of neighboring differences controls the time before a jump, and a [slow variation of the endpoint phases](signed-path.md#a-direct-lower-bound-for-arbitrary-local-terms) bounds all bounded-range generators from below. The [full preparation proof](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) adds local recycling and removal of unwanted strings. These results use a per-site strength budget and a fixed trace-distance tolerance.
+The [signed path](signed-path.md) uses the same weighted differences as the positive chain. It alternates their Hamiltonian signs while retaining positive loss rates. The target is now a stationary eigenvector inside the spectrum. An exchange of neighboring differences controls the time before a jump, and a [slow variation of the endpoint phases](signed-path.md#a-direct-lower-bound-for-arbitrary-local-terms) bounds all bounded-range generators from below. The [full preparation proof](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/f1cfd6f5e287b019da57ef9d68f638bec7415a52/science/positive-wall.md) adds local recycling and removal of unwanted strings. These results use a per-site strength budget and a fixed trace-distance tolerance.
 
 ## Energy budgets and interpretation
 

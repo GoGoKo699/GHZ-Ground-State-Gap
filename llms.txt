@@ -11,7 +11,7 @@
 - [Two-site terms](science/two-body.md) uses one auxiliary qudit of dimension O(log n). The all-qubit two-site question is open.
 - [Locality](science/locality.md) counts sites in the repetition encoding and proves the exact ε ratio for interactions on at least half the qubits but fewer than n.
 - [Prescribed domain-wall state](science/ground-path.md) gives the full chain spectrum, the optimal two-site gap fraction Θ(ε/n³) for this exact pure marginal, and the first-excitation loss identity. [Local GHZ Stabilization](https://github.com/GoGoKo699/Local-GHZ-Stabilization) proves the mixing bounds for the fixed chain.
-- [Signed path](science/signed-path.md) proves no-jump contraction and a direct lower bound for the exact target. [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) supplies the full local reservoir and worst-input convergence.
+- [Signed path](science/signed-path.md) proves no-jump contraction and a direct lower bound for the exact target. [GHZ Stabilization Speed Limit](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/f1cfd6f5e287b019da57ef9d68f638bec7415a52/science/positive-wall.md) supplies the full local reservoir and worst-input convergence.
 - [Related work](references/related-work.md) and [bibliography](references/references.bib) identify inherited techniques and comparisons.
 
 ## Study and reproduction

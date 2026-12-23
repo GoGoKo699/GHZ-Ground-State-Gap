@@ -2,7 +2,7 @@
 
 The [positive path Hamiltonian](ground-path.md) isolates the prescribed vector as a ground state. For preparation we can keep that vector at zero energy and put other levels on **both sides** of zero. Alternating the signs of neighboring terms then makes a slowly varying amplitude error detectable within a time proportional to $`n/\sqrt{\varepsilon}`$.
 
-We prove the decay estimate needed by the [four-site reservoir](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/main/science/positive-wall.md) and a direct lower bound for arbitrary bounded-range generators with this exact stationary state. The reservoir supplies the local implementation, recycling and convergence from arbitrary inputs. The [interval-jump bound](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/main/science/interval-jumps.md) explains why simply widening the dark jumps while keeping the positive Hamiltonian cannot achieve the same order.
+We prove the decay estimate needed by the [four-site reservoir](https://github.com/GoGoKo699/GHZ-Stabilization-Speed-Limit/blob/f1cfd6f5e287b019da57ef9d68f638bec7415a52/science/positive-wall.md) and a direct lower bound for arbitrary bounded-range generators with this exact stationary state. The reservoir supplies the local implementation, recycling and convergence from arbitrary inputs. The [interval-jump bound](https://github.com/GoGoKo699/Local-GHZ-Stabilization/blob/a1c3bd19a85dcf0df26ba5bebede6d256f358795/science/interval-jumps.md) explains why simply widening the dark jumps while keeping the positive Hamiltonian cannot achieve the same order.
 
 ## The path before the first jump
 
